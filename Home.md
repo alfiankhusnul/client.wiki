@@ -2,9 +2,9 @@
 Senang sekali melihat pengunjung, pengguna, maupun para pengembang sekalian memperhatikan project kami, halaman wiki ini dibuat untuk kalian. Kalian dapat berkontribusi dengan menyumbangkan knowledge kalian di wiki ini. Kami mengharapkan feedback dari kalian.
 
 ## Table of content
-* ### [Gudeline](https://github.com/alfiankhusnul/client/wiki#guideline)
-* ### [Untuk pengguna](https://github.com/alfiankhusnul/client/wiki#untuk-pengguna-dan-pengunjung)
-* ### [Untuk pengembang](https://github.com/alfiankhusnul/client/wiki#untuk-pengembang)
+* [Gudeline](https://github.com/alfiankhusnul/client/wiki#guideline)
+* [Untuk pengguna](https://github.com/alfiankhusnul/client/wiki#untuk-pengguna-dan-pengunjung)
+* [Untuk pengembang](https://github.com/alfiankhusnul/client/wiki#untuk-pengembang)
 
 ## Guideline
 Jika anda ini berkontribusi ke wiki ini, silakan terlebih dahulu membaca [Get-Started](https://google.com) page. Hanya pengguna yang sudah terdaftar yang dapat berkontribusi. Jadi, silahkan daftar terlebih dahulu.
